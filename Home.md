@@ -4,7 +4,7 @@ Here you can find information about the features available in the modpack, with 
 
 ## How to install
 ### Client
-### Update
-### Backup
+### Update modpack
+### Backup files
 ### World pre-gen
-### Server
+### Server setup

@@ -88,7 +88,7 @@ mod: [Jobs+](https://www.curseforge.com/minecraft/mc-mods/jobsplus)
 
 ⚒️ Press 'J' to open the Jobs+ menu in-game.
 
-### Decorations:
+### Decorations
 mod: [Builders Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/buildersaddition)
 
 mod: [Builder's Delight](https://www.curseforge.com/minecraft/mc-mods/builders-delight-forge)
@@ -97,7 +97,7 @@ mod: [Builder's Delight](https://www.curseforge.com/minecraft/mc-mods/builders-d
 
 Adds about 700+ blocks, lanterns, chairs, tables & chains. Change the look of a lot of blocks, craft furniture & decorate.
 
-### Structures:
+### Structures
 mod: [Towns and Towers - Structure Add-on](https://www.curseforge.com/minecraft/mc-mods/towns-and-towers-structure-add-on)
 
 ![](https://cdn.discordapp.com/attachments/997851572916723763/997851731499176036/15476454_l.png)
@@ -132,3 +132,5 @@ mod: [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-compa
 * Give them food to have them join you
 * Will fight for you and can carry items (don't recommend storing valuables in them as they die easily)
 * Make them follow you or patrol an area
+
+### +++ AND A LOT MORE!

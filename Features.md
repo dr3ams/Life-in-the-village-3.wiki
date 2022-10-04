@@ -1,4 +1,11 @@
 ### Quests
+Current count: more than 1000!
+![2022-09-13_09 29 12](https://user-images.githubusercontent.com/7347489/193755090-828b2207-027d-4607-ab23-723dd8cb1a4f.png)
+![2022-09-13_09 29 24](https://user-images.githubusercontent.com/7347489/193755104-bbe61307-1ee6-4b78-ae15-395a11fbb8ab.png)
+![2022-09-13_09 29 38](https://user-images.githubusercontent.com/7347489/193755115-ee19f501-70c0-47cd-b491-0f84c61f1698.png)
+![2022-09-13_09 29 49](https://user-images.githubusercontent.com/7347489/193755131-5e49f922-5563-488c-9fa6-a97b4561def5.png)
+![2022-09-13_09 30 18](https://user-images.githubusercontent.com/7347489/193755151-aad477b7-2fe8-4fdf-b07c-014db42feedd.png)
+
 ### Minecolonies
 mod: [Minecolonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies)
 

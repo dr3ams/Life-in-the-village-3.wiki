@@ -1,7 +1,8 @@
 mod: [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 
 **1. Create a team. Click _My team_ button located in upper left corner of your inventory screen**
-**Invite your friends if needed.**
+
+**Invite your friends if needed or if you have them.**
 
 ![2022-09-23_21 41 49](https://user-images.githubusercontent.com/7347489/192035433-34926d7b-0d86-4320-bde2-5fd76604b144.png)
 

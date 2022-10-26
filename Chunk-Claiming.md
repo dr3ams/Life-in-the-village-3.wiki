@@ -1,5 +1,7 @@
 mod: [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 
+**The configuration file is located in** _defaultconfigs/ftbchunks.snbt_ **so if you as a server administrator want to modify values such as** _Max Claimed Chunks_ **or** _Max Force Loaded Chunks_ **you can do it there.**
+
 **1. Create a team. Click _My team_ button located in upper left corner of your inventory screen**
 
 **Invite your friends if needed or if you have them.**

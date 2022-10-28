@@ -84,6 +84,8 @@ mod: [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 ### Modular tools
 mod: [Tinkers Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)
 ### Jobs
+![изображение_2022-10-28_095448915](https://user-images.githubusercontent.com/7347489/198522208-f8e78f04-f28e-4c0b-8a41-e2f8f1c80b18.png)
+
 mod: [Jobs+](https://www.curseforge.com/minecraft/mc-mods/jobsplus)
 
 ⚒️ Adds 10 Jobs to Minecraft that you can perform!

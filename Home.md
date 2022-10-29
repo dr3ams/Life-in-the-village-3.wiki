@@ -115,6 +115,9 @@ Instal it in default location: "C:\Program Files\Java\jdk-17.0.4.1\bin\java.exe"
 
 6. Run run.bat or .sh
 
+If you have an error in console about "_Error occurred during initialization of VM_" try setting full path in run.bat
+Open it with file editor. Change **java** (in the beginning) to **"C:\Program Files\Java\jdk-17.0.*\bin\java.exe"** (where your java is installed)
+
 7. Enjoy
 
 _You may also need to do a port forwarding:_ 

@@ -1,4 +1,6 @@
-A mod by DAQEM
+A mod by [DAQEM](https://www.curseforge.com/members/daqem/projects). 
+
+[Modpage](https://www.curseforge.com/minecraft/mc-mods/jobsplus)
 
 Jobs+ is a mod that adds 10 jobs to the game. 
 

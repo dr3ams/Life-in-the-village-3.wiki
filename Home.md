@@ -26,9 +26,10 @@ If you already have Minecraft launcher installed and working you can either sear
 4. In "Choose a Game" prompt click on Minecraft, click "edit" and choose the folder that you made in step 2
 ![](https://i.imgur.com/vGl8i50.png)
 
-If you want to update the java that curseforge uses you will need to manually download and install java ```Windows Offline (64-bit)```
-https://www.java.com/en/download/manual.jsp
-![](https://i.imgur.com/M30Ag3b.png)
+If you want to update the java that curseforge uses you will need to manually download and install java:
+
+https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe
+
 
 **AFTER INSTALLING 64BIT JAVA**
 In the curseforge app:
@@ -103,9 +104,9 @@ https://www.curseforge.com/minecraft/modpacks/life-in-the-village-3/files
 
 2. Minecraft 1.18.2 server requires JAVA 17. If you don't have it you can download it here: 
 
-[https://www.oracle.com/java/technologies/downloads/#java17](https://www.oracle.com/java/technologies/downloads/#java17)
+[https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe)
 
-Instal it in default location: "C:\Program Files\Java\jdk-17.0.4.1\bin\java.exe"
+Instal it in default location: "C:\Program Files\Java\jdk-17.0.5\bin\java.exe"
 
 3. Open eula.txt file, read EULA and change "false" to "true" if you accept it.
 

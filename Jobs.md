@@ -107,7 +107,7 @@ If you do not feel like checking your job progress through the Jobs+ menu there 
 
 ![зображення_2022-11-05_183855233](https://user-images.githubusercontent.com/7347489/200131013-70083b3c-9d0b-4120-967c-e0be2f20eb43.png)
 
-**What items can I unlock with each job?**
+# What items can I unlock with each job?
 Each job comes with its own unique items that you can unlock by levelling up. Each of these items are listed below.
 
 **Alchemist items:**
@@ -236,90 +236,109 @@ Note: If you wish to upgrade your current hammer to make a better one, it will k
 * Reinforced Netherite Leggings which are unlocked at level 75. The leggings have +12 armor, +5 armor toughness and +2 knockback resistance. They also have 240 extra durability than vanilla netherite leggings. To repair it you will need to combine the leggings with 1 block of netherite in an anvil.
 * Reinforced Netherite Chestplate which is unlocked at level 100. The chestplate has +13 armor, +5 armor toughness and +2 knockback resistance. It also has 256 extra durability than a vanilla netherite chestplate. To repair it you will need to combine the chestplate with 1 block of netherite in an anvil.
 
-**What power-ups and superpowers can I get with each job?**
+# What power-ups and superpowers can I get with each job?
 
 Each job comes with its own unique power-ups and superpowers which will help you with your Jobs+ journey. The power-ups cost 10 coins each and the superpower is unlocked when you reach level 100 of a job. All the power-ups and superpowers for each job are listed below. These power-ups and superpowers can also be disabled by clicking them under the jobs+ menu.
 
-Alchemist Power-ups
+**Alchemist Power-ups**
 
-Harmful potion immunity makes you immune to bad potions such as bad omen, hunger, poison, slowness, harming, weakness, mining fatigue, levitation, nausea, wither, blindness, bad luck and instant damage. When an effect is removed, 'Removed bad effect.' will show at the bottom.
-1.5x potion duration makes potions last 1.5x longer than usual. So for example if a potion usually lasts 2 minutes it will now last for 3 minutes.
-Double health with potion of healing will give you twice as much health with the potion of healing. So for example instead of gaining 2 hearts with the potion, you will now gain 4 hearts.
-Alchemist Superpower
+* Harmful potion immunity makes you immune to bad potions such as bad omen, hunger, poison, slowness, harming, weakness, mining fatigue, levitation, nausea, wither, blindness, bad luck and instant damage. When an effect is removed, 'Removed bad effect.' will show at the bottom.
+* 1.5x potion duration makes potions last 1.5x longer than usual. So for example if a potion usually lasts 2 minutes it will now last for 3 minutes.
+* Double health with potion of healing will give you twice as much health with the potion of healing. So for example instead of gaining 2 hearts with the potion, you will now gain 4 hearts.
 
-2x potion duration makes potions last 2x longer than usual. So for example if a potion usually lasts 2 minutes it will now last for 4 minutes. If you are also using the 1.5x duration that will take effect too. So if you drink a potion that lasts 2 minutes, it will now last for 6 minutes.
-Builder Power-ups
+**Alchemist Superpower**
 
-A chance to get your block back makes it so when you place a block there is a chance to get it back. This is disabled for valuable blocks.
-Use blocks in backpack first makes it so when you place a block it will use the blocks that are in your backpack first so you don't have to keep getting blocks out of your backpack.
-Double jump and less fall damage allows you to jump once and then jump again in mid air. You will also take less fall damage.
-Builder Superpower
+* 2x potion duration makes potions last 2x longer than usual. So for example if a potion usually lasts 2 minutes it will now last for 4 minutes. If you are also using the 1.5x duration that will take effect too. So if you drink a potion that lasts 2 minutes, it will now last for 6 minutes.
 
-Triple jump and no fall damage allows you to jump once and then jump twice more in mid air. You will also take no fall damage.
-Digger Power-ups
+* Builder Power-ups
 
-Blocks mined go into your inventory makes it so when you dig up blocks, the blocks will go straight into your inventory.
-A chance to dig up minerals makes it so you have a small chance to dig up minerals. These minerals include exp, iron nuggets, gold nuggets, iron ingots, gold ingots, blocks of iron and blocks of gold.
-Haste I when digging makes it so you get haste I while you are digging.
-Digger Superpower
+* A chance to get your block back makes it so when you place a block there is a chance to get it back. This is disabled for valuable blocks.
+* Use blocks in backpack first makes it so when you place a block it will use the blocks that are in your backpack first so you don't have to keep getting blocks out of your backpack.
+* Double jump and less fall damage allows you to jump once and then jump again in mid air. You will also take less fall damage.
 
-Haste II and speed I when digging makes it so you get haste II and speed I when you dig.
-Enchanter Power-ups
+**Builder Superpower**
 
-Remove curses using a grindstone allows you to remove curses from an item when you put it in a grindstone. In vanilla a grindstone only removes enchantments and not curses.
-+1 Enchanting level on enchanting makes it so you get 1 extra level when you enchant. So for example if you choose fortune 3 you will get fortune 4.
-Double experience makes it so you get twice as much experience than usual from killing mobs, mining etc.
-Enchanter Superpower
+* Triple jump and no fall damage allows you to jump once and then jump twice more in mid air. You will also take no fall damage.
 
-Enchantments in an anvil add up makes it so you enchantments add up rather than give you 1 extra level with that enchantment. So for example if you now combine 2 protection II books you will get protection IV. In vanilla you would only get protection III.
-Farmer Power-ups
+**Digger Power-ups**
 
-A chance to get double drops makes it so you have a chance to get twice as many drops when harvesting crops.
-A chance to get better drops makes it so you have a chance to get even better drops when harvesting. When harvesting carrots there is a chance you will get a golden carrot, when harvesting beetroot there is a chance you will get beetroot soup, when harvesting wheat there is a chance you will get a hay bale and when harvesting potatoes there is a chance you will get a baked potato.
-+1 random color wool when shearing makes it so when you shear a sheep you will get 1 extra wool with a random color.
-Farmer Superpower
+* Blocks mined go into your inventory makes it so when you dig up blocks, the blocks will go straight into your inventory.
+* A chance to dig up minerals makes it so you have a small chance to dig up minerals. These minerals include exp, iron nuggets, gold nuggets, iron ingots, gold ingots, blocks of iron and blocks of gold.
+* Haste I when digging makes it so you get haste I while you are digging.
 
-Double crop and wool drops makes it so you get twice as many crops when you are harvesting and twice as much wool when you are shearing sheep. If you also have the 'A chance to get double drops' power-up you there is a chance you will be able to get 4x as many crops.
-Fisherman Power-ups
+**Digger Superpower**
 
-Double job-exp makes it so you get twice as much fisherman job-exp than usual.
-A chance to get 2 extra drops makes it so there is a chance that you will get 3 drops instead of 1.
-Jobs+ rod is a grappling hook allows the player to be flung forward into the air. It is super handy to also climb up mountains as you can scale walls up to 7 blocks at a time.
-Fisherman Superpower
+* Haste II and speed I when digging makes it so you get haste II and speed I when you dig.
 
-A chance to get 5 extra drops gives the player a chance to get 5 extra drops while fishing.
-Hunter Power-ups
+**Enchanter Power-ups**
 
-Meat gives one extra hunger bar makes it so meat will give one extra hunger bar when eaten. So for example with steak you would get 4 hunger bars in vanilla but with the powerup you would get 5.
-Strength II and speed I on kill makes it so when the player kills a mob they get strength II and speed I.
-Chance to drop the head gives the player a chance to get the head of the mob that they kill.
-Hunter Superpower
+* Remove curses using a grindstone allows you to remove curses from an item when you put it in a grindstone. In vanilla a grindstone only removes enchantments and not curses.
+* +1 Enchanting level on enchanting makes it so you get 1 extra level when you enchant. So for example if you choose fortune 3 you will get fortune 4.
+* Double experience makes it so you get twice as much experience than usual from killing mobs, mining etc.
 
-Shoot 3 arrows and 25% more damage makes it so when a player shoots arrows with a Jobs+ hunters bow, 3 arrows are shot and cause 25% more damage.
-Lumberjack Power-ups
+**Enchanter Superpower**
 
-A chance to get a double log drop makes it so when the player harvests a log, there is a chance they will get 2 logs instead of 1.
-A chance to get haste II on harvest gives the player a chance to get get haste II when they harvest a tree.
-Get better apples from leaves gives the player a chance to get better apples when they break leaves like golden apples and enchanted golden apples.
-Lumberjack Superpower
+* Enchantments in an anvil add up makes it so you enchantments add up rather than give you 1 extra level with that enchantment. So for example if you now combine 2 protection II books you will get protection IV. In vanilla you would only get protection III.
 
-Logs go into your inventory makes it so when the player harvests trees, the logs go straight into their inventory.
-Miner Power-ups
+**Farmer Power-ups**
 
-Ore vein miner allows the player to mine a whole ore vein at once. To do this, hold v and mine an ore in a vein and it will mine the whole vein. There is an option to change the key bind under controls and key binds.
-Automatically smelt ores allows the player to automatically smelt ores when mining them. It also works with vein miner.
-Haste I when mining gives the player haste I when they are mining.
-Miner Superpower
+* A chance to get double drops makes it so you have a chance to get twice as many drops when harvesting crops.
+* A chance to get better drops makes it so you have a chance to get even better drops when harvesting. When harvesting carrots there is a chance you will get a golden carrot, when harvesting beetroot there is a chance you will get beetroot soup, when harvesting wheat there is a chance you will get a hay bale and when harvesting potatoes there is a chance you will get a baked potato.
+* +1 random color wool when shearing makes it so when you shear a sheep you will get 1 extra wool with a random color.
 
-Haste II and speed I when mining gives the player haste II and speed I when they are mining.
-Smith Power-ups
+**Farmer Superpower**
 
-Mobs can freeze when they hit you makes it so when mobs hit you, there is a chance they will freeze.
-Enchantments from items to books allows the player to take enchantments off an item and put them on a book. This is done by putting the item and a book in an anvil. The item gets consumed in the process.
-No fire damage with Jobs+ armor makes the player not take any fire damage when they wear Jobs+ armor.
-Smith Superpower
+* Double crop and wool drops makes it so you get twice as many crops when you are harvesting and twice as much wool when you are shearing sheep. If you also have the 'A chance to get double drops' power-up you there is a chance you will be able to get 4x as many crops.
 
-Crafted items will be unbreakable makes items unbreakable when crafted.
+**Fisherman Power-ups**
+
+* Double job-exp makes it so you get twice as much fisherman job-exp than usual.
+* A chance to get 2 extra drops makes it so there is a chance that you will get 3 drops instead of 1.
+* Jobs+ rod is a grappling hook allows the player to be flung forward into the air. It is super handy to also climb up mountains as you can scale walls up to 7 blocks at a time.
+
+**Fisherman Superpower**
+
+* A chance to get 5 extra drops gives the player a chance to get 5 extra drops while fishing.
+
+**Hunter Power-ups**
+
+* Meat gives one extra hunger bar makes it so meat will give one extra hunger bar when eaten. So for example with steak you would get 4 hunger bars in vanilla but with the powerup you would get 5.
+* Strength II and speed I on kill makes it so when the player kills a mob they get strength II and speed I.
+* Chance to drop the head gives the player a chance to get the head of the mob that they kill.
+
+**Hunter Superpower**
+
+* Shoot 3 arrows and 25% more damage makes it so when a player shoots arrows with a Jobs+ hunters bow, 3 arrows are shot and cause 25% more damage.
+
+**Lumberjack Power-ups**
+
+* A chance to get a double log drop makes it so when the player harvests a log, there is a chance they will get 2 logs instead of 1.
+* A chance to get haste II on harvest gives the player a chance to get get haste II when they harvest a tree.
+* Get better apples from leaves gives the player a chance to get better apples when they break leaves like golden apples and enchanted golden apples.
+
+**Lumberjack Superpower**
+
+* Logs go into your inventory makes it so when the player harvests trees, the logs go straight into their inventory.
+
+**Miner Power-ups**
+
+* Ore vein miner allows the player to mine a whole ore vein at once. To do this, hold v and mine an ore in a vein and it will mine the whole vein. There is an option to change the key bind under controls and key binds.
+* Automatically smelt ores allows the player to automatically smelt ores when mining them. It also works with vein miner.
+* Haste I when mining gives the player haste I when they are mining.
+
+**Miner Superpower**
+
+* Haste II and speed I when mining gives the player haste II and speed I when they are mining.
+
+**Smith Power-ups**
+
+* Mobs can freeze when they hit you makes it so when mobs hit you, there is a chance they will freeze.
+* Enchantments from items to books allows the player to take enchantments off an item and put them on a book. This is done by putting the item and a book in an anvil. The item gets consumed in the process.
+* No fire damage with Jobs+ armor makes the player not take any fire damage when they wear Jobs+ armor.
+
+**Smith Superpower**
+
+* Crafted items will be unbreakable makes items unbreakable when crafted.
 # OP Commands
 
 /job debug [playername] shows all the Jobs+ information of a player.
@@ -328,3 +347,35 @@ Crafted items will be unbreakable makes items unbreakable when crafted.
 /job set exp [playername] [job] [exp] sets the exp for the players job.
 /job set level [playername] [job] [level] sets the job level for the player.
 /job set powerup [playername] [job] [powerupnumber] [enabledisablenumber] enables/disables a power-up for the player. Powerupnumber refers to where in the power-up list the power-up is. Enabledisablenumber refers to what number is used to enable and disable a power-up. 0= hasn't been bought yet, 1=enable and 2=disable.
+
+# Jobs+ GUI
+The Jobs+ GUI has everything you need to understand the mod. All the GUIs features are listed below,
+
+## All Jobs
+
+This lists all the jobs that are available to the player. The green ones are the jobs that the player is performing and the red ones are the jobs that the player is not performing. You access it by going under the Jobs+ menu and clicking the book icon.
+
+![зображення_2022-11-05_185539249](https://user-images.githubusercontent.com/7347489/200131764-aba83f18-3396-42f0-ae22-66903fede259.png)
+## Performing Jobs
+The performing jobs section shows what jobs the player is performing. You access it by going under the Jobs+ menu and clicking the tick icon.
+
+![зображення_2022-11-05_185605423](https://user-images.githubusercontent.com/7347489/200131779-6cbb042c-cedf-4e01-b621-815291fb39eb.png)
+## Not Performing Jobs
+The not performing jobs section shows what jobs the player is not performing. You access it by going under the Jobs+ menu and clicking the cross icon.
+## Job Info
+The job info section gives you information about the job. You access it by going under the Jobs+ menu, clicking a job and then click the information icon at the top right.
+
+![зображення_2022-11-05_185646712](https://user-images.githubusercontent.com/7347489/200131803-a86d2113-da82-4080-996d-e6ac236902a8.png)
+## Job Crafting Recipes
+The job crafting recipes section gives you the crafting recipes for the items you can unlock with each job. You access it by going under the Jobs+ menu, clicking a job and then click the crafting table icon at the top right. You then click an item to see the recipe.
+
+![зображення_2022-11-05_185712672](https://user-images.githubusercontent.com/7347489/200131820-9c683872-4fe5-414a-9cda-9ab6c27ee5a0.png)
+## Power-ups
+The power-ups section gives you a list of the power-ups and superpowers you can unlock with each job. You access it by going under the Jobs+ menu, clicking a job and then click the up arrow icon at the top right. You then click a power-up to buy it. Once you have bought it you can enable it and disable it by clicking the power-up. The power-up will be red if it is disabled, green if it is enabled and wont have a color when it hasn't been unlocked. The superpower will automatically unlock when you reach level 100 of a job.
+
+![зображення_2022-11-05_185736661](https://user-images.githubusercontent.com/7347489/200131838-48835c9c-5b32-48bd-8212-67c16df34ab3.png)
+## How To Get Exp
+The how to get exp section gives you information on how to level up in a job. You access it by going under the Jobs+ menu, clicking a job and then click the EXP orb icon at the top right.
+
+![зображення_2022-11-05_185756022](https://user-images.githubusercontent.com/7347489/200131856-cbe2099c-df13-46f5-afc3-ae9107b98d63.png)
+

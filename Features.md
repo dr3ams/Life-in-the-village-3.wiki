@@ -26,10 +26,27 @@ mod: [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villager
 
 Ever felt bored of the Minecraft Villagers? Do you wish they sold more useful items? More Villagers aims to fix that by adding multiple new villager jobs, all with unique trades, workstations, and advancements!
 
+### Productive Villagers
+![](https://media.forgecdn.net/attachments/490/316/pv_logo_long.png)
+
+mod: [Productive Villagers](https://www.curseforge.com/minecraft/mc-mods/productive-villagers)
+
+### Villager Workers
+![](https://i.imgur.com/bMd1xPZ.png)
+
+mod: [Workers](https://www.curseforge.com/minecraft/mc-mods/workers)
+
+Features: 
+* Hireable workers with emeralds
+* Inventory
+* Village spawning
+
 ### New Biomes
 mod: [Pioneer](https://www.curseforge.com/minecraft/mc-mods/pioneer)
 
 ![изображение_2022-09-28_112643794](https://user-images.githubusercontent.com/7347489/192728112-2c3ac014-855f-4ebc-aa96-406a8f057ead.png)
+
+ Pioneer is an expansive biome and world generation mod aimed at complementing the vanilla biomes by keeping it simple and not straying too far from the vanilla style. It comes with my take on several popular trees such as firs and redwoods. New biomes includes: Aspen Grove, Autumnal Coniferous Forest, Baobab Fields, Blossoming Fields, Boreal Forest, Crystal Lakes, Desert Shrublamd, Flooded Forest, Overgrown Spires, Pine Meadows, Prairie, Redwoods, Red Rock Canyon, Snowy Boreal Forest, Snowy Redwoods, Verdant Sands, Willow Wetlands, Windswept Cliffs
 
 ### Technology
 mod: [Create](https://www.curseforge.com/minecraft/mc-mods/create)

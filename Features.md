@@ -27,7 +27,7 @@ mod: [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villager
 Ever felt bored of the Minecraft Villagers? Do you wish they sold more useful items? More Villagers aims to fix that by adding multiple new villager jobs, all with unique trades, workstations, and advancements!
 
 ### Productive Villagers
-![](https://media.forgecdn.net/attachments/490/316/pv_logo_long.png)
+![зображення_2022-11-05_182939383](https://user-images.githubusercontent.com/7347489/200129929-66ee575c-fc12-4745-8f36-81387e8623b1.png)
 
 mod: [Productive Villagers](https://www.curseforge.com/minecraft/mc-mods/productive-villagers)
 

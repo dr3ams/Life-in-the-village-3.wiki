@@ -252,7 +252,7 @@ Each job comes with its own unique power-ups and superpowers which will help you
 
 * 2x potion duration makes potions last 2x longer than usual. So for example if a potion usually lasts 2 minutes it will now last for 4 minutes. If you are also using the 1.5x duration that will take effect too. So if you drink a potion that lasts 2 minutes, it will now last for 6 minutes.
 
-* Builder Power-ups
+**Builder Power-ups**
 
 * A chance to get your block back makes it so when you place a block there is a chance to get it back. This is disabled for valuable blocks.
 * Use blocks in backpack first makes it so when you place a block it will use the blocks that are in your backpack first so you don't have to keep getting blocks out of your backpack.

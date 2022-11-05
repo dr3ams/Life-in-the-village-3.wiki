@@ -21,6 +21,7 @@ Let the professionals do their job and solve issues they are familiar with while
 • no performance impact on your PC while running the server for yourself and friends;
 
 • 24/7 support for any issues.
+
 • they also have servers for other games like **Terraria, Valheim, ARK, etc.**
 
 Click on the link below, select plan(at least 6 GB), use my code **xdreamz** to get 25% off your first month and enjoy playing with your friends!

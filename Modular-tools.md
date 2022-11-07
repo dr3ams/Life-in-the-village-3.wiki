@@ -1,7 +1,7 @@
-mod: 
 ## Creating tools
 **Getting Started**
-Tinkers' Construct is a mod about putting tools together in a wide variety of ways, then modifying them until they turn into something else. The tools never disappear and can be named and changed to your heart's desire. Once you make them, they're yours forever. Many different materials can be used to make your tools.
+
+[Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is a mod about putting tools together in a wide variety of ways, then modifying them until they turn into something else. The tools never disappear and can be named and changed to your heart's desire. Once you make them, they're yours forever. Many different materials can be used to make your tools.
 
 **You should also check in-game quest chapter for progression and in-game mod guide books**
 

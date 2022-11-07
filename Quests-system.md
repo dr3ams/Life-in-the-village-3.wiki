@@ -1,13 +1,38 @@
+You can access quest window either by using special quest book item or clicking on a button in the upper left corner of inventory screen
+
+![image](https://user-images.githubusercontent.com/7347489/200350156-e33c09fd-04d4-4e5a-8294-23170cd5400e.png)
+
+_You can craft a new quest book with a book and stone._
+
+### Quest types
+**Quests come in a number of different types in this pack:**
+
+* A majority of the quests in this pack will be completed by gaining the required item in your inventory. You will automatically get a pop up message in the top corner when this happens.
+![2022-11-07_17 42 06](https://user-images.githubusercontent.com/7347489/200350945-4f279cb3-2e60-48fc-bcff-8e994cd06fbe.png)
+
+* You can have quests for simply traveling to a destination or by traveling a certain number of blocks. This type of quests are often tied to completing an advancement. For example visiting Nether quest is tied to _"We Need to Go Deeper"_ advancement.
+![2022-11-07_17 43 12](https://user-images.githubusercontent.com/7347489/200351261-3ca6d275-9804-4346-a691-cb4f6d7369c1.png)
+
+* How about playing Minecraft for 5 days? (ingame of course) Reach certain Minecraft day quest type:
+![2022-11-07_17 44 51](https://user-images.githubusercontent.com/7347489/200351602-4e3a2ff9-f467-48c4-843d-d31f932c4c18.png)
+
+* The final quest type, probably my favourite, simply requires you to click the checkbox in the Tasks box to complete the quest. Pretty easy, right? These quests are almost always informative, like this quest about using JEI. Don't miss it.
+![2022-11-07_17 48 47](https://user-images.githubusercontent.com/7347489/200352488-8c0d4b3a-5f66-4ac3-8200-3ce9edf7f6a0.png)
+
+### Rewards
+
+To collect any reward simply click on it in the above Rewards box when you see the green checkmark(meaning the task is completed)
+
+![image](https://user-images.githubusercontent.com/7347489/200354087-e5ab6140-07a2-4cbe-9cb4-5c17c4c62d6d.png)
+
+![image](https://user-images.githubusercontent.com/7347489/200354314-bb5d79cb-baf1-4573-9fa5-e1bd61591e6a.png)
+
+You can also click **"Collect all"** button in the upper right corner of quest window.
+
+![image](https://user-images.githubusercontent.com/7347489/200353869-3bc06ff8-ead6-4cb4-915a-842cbbb34aeb.png)
 
 
-
-There are couple types of quests:
-
-to accept it press the quest icon and then checkmark icon.
-
-to claim reward - click on a reward icon
-
-# Coin shop
+### Coin shop
 
 
 

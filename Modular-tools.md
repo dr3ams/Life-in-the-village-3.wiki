@@ -1,5 +1,5 @@
 mod: 
-
+## Creating tools
 **Getting Started**
 Tinkers' Construct is a mod about putting tools together in a wide variety of ways, then modifying them until they turn into something else. The tools never disappear and can be named and changed to your heart's desire. Once you make them, they're yours forever. Many different materials can be used to make your tools.
 
@@ -25,3 +25,15 @@ Next step is the Tinker Station, where  you build, modify, and repair tools like
 ***
 
 The next step is to build a Smeltery, so you can process metals and use them for tool parts as well. All you need is some gravel, sand and clay.
+
+## Weapon Leveling
+mod: [Weapon leveling](https://www.curseforge.com/minecraft/mc-mods/weapon-leveling)
+
+Killing different mobs will give you weapon XP Points(Default: Animals=2; Monsters=10; Mini Bosses=50; Boss=100). Hitting Entities will also give you 1 XP point occasionally (Default: 20% Chance).
+The default max level is 100, every level will take more XP Points to level up than the one before it.
+
+Weapons:
+Every level will increase the weapon's overall damage by 0.1 Attack Damage. 
+
+Armor:
+Every level will increase the amount of damage reduction. This happens relative to the maximum reduction percentage (Default: 50%).

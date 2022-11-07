@@ -33,8 +33,19 @@ You can also click **"Collect all"** button in the upper right corner of quest w
 
 ![image](https://user-images.githubusercontent.com/7347489/200353869-3bc06ff8-ead6-4cb4-915a-842cbbb34aeb.png)
 
-
 ### Coin shop
+_When there is no mod for what you want - make it yourself_
 
+From time to time by doing quests you can get coins: Copper, Iron, Gold, Diamond, Netherite and Nether(nether only type of quests). You can then exchange them in the special Quest chapter. They're repeatable type of quests so you can repeat them as many as you want.
+![2022-11-07_18 00 13](https://user-images.githubusercontent.com/7347489/200357055-d3dba3ec-19cb-4e06-90b3-536b6ff5317b.png)
 
+There are two type of rewards:
+* Random reward (often more generous but completely random)
 
+![2022-11-07_18 11 05](https://user-images.githubusercontent.com/7347489/200357911-c1927d3a-5a69-4687-923e-33211be22c14.png)
+
+* Choice reward (so you can pick what you need right now)
+
+![2022-11-07_18 11 12](https://user-images.githubusercontent.com/7347489/200357936-e4b1158a-81b8-44c1-97cc-94d4be290ac3.png)
+
+That's all for today. Leave your suggestion for quests and what rewards would be useful for you on [github](https://github.com/dr3ams/Life-in-the-village-3/issues/new?assignees=&labels=suggestion&template=FEATURE_REQUEST.yaml&title=%5BSuggestion%5D%3A+) or in our [discord server](https://discord.gg/npNApNFn2r)

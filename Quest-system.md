@@ -4,6 +4,8 @@ You can access quest window either by using special quest book item or clicking 
 
 _You can craft a new quest book with a book and stone._
 
+![image](https://user-images.githubusercontent.com/7347489/200354580-a00404c1-da13-4c61-ab76-c48b51988214.png)
+
 ### Quest types
 **Quests come in a number of different types in this pack:**
 

@@ -59,5 +59,11 @@ The default max level is 100, every level will take more XP Points to level up t
 Weapons:
 Every level will increase the weapon's overall damage by 0.1 Attack Damage. 
 
+![image](https://user-images.githubusercontent.com/7347489/200603114-997d1d27-a94a-43a6-8f82-170565d010b3.png)
+
+Also support Tinker's Construct weapons!
+
 Armor:
 Every level will increase the amount of damage reduction. This happens relative to the maximum reduction percentage (Default: 50%).
+
+![image](https://user-images.githubusercontent.com/7347489/200603479-d0b2e386-357b-44cc-92d7-743191614125.png)

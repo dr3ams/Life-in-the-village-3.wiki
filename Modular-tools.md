@@ -29,14 +29,24 @@ Next step is the Tinker Station, where  you build, modify, and repair tools like
 ***
 
 The next step is to build a Smeltery, so you can process metals and use them for tool parts as well. All you need is some gravel, sand and clay.
+
 ![image](https://user-images.githubusercontent.com/7347489/200586425-ad98217a-8a6d-4fc6-b936-d1caac6e3ae6.png)
 
 ![image](https://user-images.githubusercontent.com/7347489/200586888-3b27768b-c4a4-4867-a5d5-37dc5c5a3705.png)
 
 ![image](https://user-images.githubusercontent.com/7347489/200587246-a6016c34-0c5a-4b0c-a8a1-5fc29f16f1a7.png)
 
-For Basic Smeltery you will need the following blocks:
+For **Basic Smeltery** you will need the following blocks:
+* ![image](https://user-images.githubusercontent.com/7347489/200595918-bb8fcae4-44c4-4797-af79-c184bfb0b0e5.png) Seared Melter (melts resources)
+* ![image](https://user-images.githubusercontent.com/7347489/200596245-9c2c0a6c-6d9c-4a0e-b1ba-1a26c5608466.png) Seared Heater (solid fuel) or ![image](https://user-images.githubusercontent.com/7347489/200596157-ab35cd7f-31f3-4bb9-bccb-cdbb7e24e324.png) Fuel Tank(liquid fuel)
+* ![image](https://user-images.githubusercontent.com/7347489/200596340-1e6e1810-0ebd-41b3-a7a4-66c8b969975d.png) Seared Faucet(drains liquids from Smeltery)
+* ![image](https://user-images.githubusercontent.com/7347489/200596389-726408b8-6082-4c40-ae28-ade8ad992891.png) Seared Casting Table (cast items using molten metals from a Smeltery)
+* ![image](https://user-images.githubusercontent.com/7347489/200596428-9880a15d-750c-4b4a-b4c9-2bdadf2b4e76.png) Seared Casting Basin (cast blocks using molten metals from a Smeltery
+* ![image](https://user-images.githubusercontent.com/7347489/200596457-868d9fcf-f9e4-41e4-bdf4-b7199b273dab.png) Casts
 
+![image](https://user-images.githubusercontent.com/7347489/200596095-d96a2c58-246e-4f6f-b9d3-1e273f556832.png)
+
+![image](https://user-images.githubusercontent.com/7347489/200599042-e4d6cde8-9ae5-40ab-8475-a769606097e8.png)
 
 ## Weapon Leveling
 mod: [Weapon leveling](https://www.curseforge.com/minecraft/mc-mods/weapon-leveling)

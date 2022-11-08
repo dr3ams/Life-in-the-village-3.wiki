@@ -5,7 +5,11 @@
 
 **You should also check in-game quest chapter for progression and in-game mod guide books**
 
+![image](https://user-images.githubusercontent.com/7347489/200585761-a056f7e0-7e47-472a-a4f0-ad683febf729.png)
+
 ![image](https://user-images.githubusercontent.com/7347489/200359406-364d6b94-214e-4813-925d-87f30e38df4a.png)
+
+![image](https://user-images.githubusercontent.com/7347489/200585952-6d238cbe-1ab5-45b4-b705-95828c93f892.png)
 
 ***
 
@@ -25,6 +29,14 @@ Next step is the Tinker Station, where  you build, modify, and repair tools like
 ***
 
 The next step is to build a Smeltery, so you can process metals and use them for tool parts as well. All you need is some gravel, sand and clay.
+![image](https://user-images.githubusercontent.com/7347489/200586425-ad98217a-8a6d-4fc6-b936-d1caac6e3ae6.png)
+
+![image](https://user-images.githubusercontent.com/7347489/200586888-3b27768b-c4a4-4867-a5d5-37dc5c5a3705.png)
+
+![image](https://user-images.githubusercontent.com/7347489/200587246-a6016c34-0c5a-4b0c-a8a1-5fc29f16f1a7.png)
+
+For Basic Smeltery you will need the following blocks:
+
 
 ## Weapon Leveling
 mod: [Weapon leveling](https://www.curseforge.com/minecraft/mc-mods/weapon-leveling)

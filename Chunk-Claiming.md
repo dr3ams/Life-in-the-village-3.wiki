@@ -1,3 +1,4 @@
+# 1.18.2 version
 mod: [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 
 **The configuration file is located in** _defaultconfigs/ftbchunks.snbt_ **so if you as a server administrator want to modify values such as** _Max Claimed Chunks_ **or** _Max Force Loaded Chunks_ **you can do it there.**

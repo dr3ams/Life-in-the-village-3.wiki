@@ -28,3 +28,5 @@ Right-click on waypoints and death points to edit or delete them
 **Left-click on map to select chunks that will belong to you, or right-click to deselect(unclaim)**
 
 ![2022-09-23_21 42 50](https://user-images.githubusercontent.com/7347489/192035973-3e8e6fb6-6094-432a-8959-e0665d1b753f.png)
+
+# 1.19.2 version

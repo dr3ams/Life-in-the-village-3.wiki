@@ -1,7 +1,27 @@
+# 1.19.2 version - Open Parties and Claims
+mod: [Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims)
+
+' - open the mod UI. _Can be changed in the controls menu._
+
+![image](https://github.com/dr3ams/Life-in-the-village-3/assets/7347489/6724ca56-891a-4c43-b00f-e1448ca57a88)
+
+The mod is mainly configured through the main config file at _[world directory]/serverconfig/openpartiesandclaims-server.toml_, while the server isn't running. Server claim, expired claim and wilderness configs, as well as the default player config, can be edited by OPs in-game with the UI. Normal players can configure their own player config with the same UI.
+
+To claim a chunk open a world map (M) and right-click the chunk you want to claim.
+
+![image](https://github.com/dr3ams/Life-in-the-village-3/assets/7347489/14f96b32-1b31-416a-bf12-35631519a270)
+
+From the dropdown menu select 'Claim Chunk'.
+
+If playing on a server you can also forceload a chunk by clicking on already claiming chunk and choosing 'Forceload selected'
+
+![image](https://github.com/dr3ams/Life-in-the-village-3/assets/7347489/3387ea7c-28c9-4bcd-a3c9-0880bce8ac4e)
+
+
 # 1.18.2 version - FTB Chunks
 mod: [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 
-**The configuration file is located in** _defaultconfigs/ftbchunks.snbt_ **so if you as a server administrator want to modify values such as** _Max Claimed Chunks_ **or** _Max Force Loaded Chunks_ **you can do it there.**
+**The configuration file is located in** _[world directory]/serverconfig/ftbchunks.snbt_ **so if you as a server administrator want to modify values such as** _Max Claimed Chunks_ **or** _Max Force Loaded Chunks_ **you can do it there.**
 
 **1. Create a team. Click _My team_ button located in upper left corner of your inventory screen**
 
@@ -28,6 +48,3 @@ Right-click on waypoints and death points to edit or delete them
 **Left-click on map to select chunks that will belong to you, or right-click to deselect(unclaim)**
 
 ![2022-09-23_21 42 50](https://user-images.githubusercontent.com/7347489/192035973-3e8e6fb6-6094-432a-8959-e0665d1b753f.png)
-
-# 1.19.2 version - Open Parties and Claims
-mod: [Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims)

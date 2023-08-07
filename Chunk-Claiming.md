@@ -1,4 +1,4 @@
-# 1.18.2 version
+# 1.18.2 version - FTB Chunks
 mod: [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 
 **The configuration file is located in** _defaultconfigs/ftbchunks.snbt_ **so if you as a server administrator want to modify values such as** _Max Claimed Chunks_ **or** _Max Force Loaded Chunks_ **you can do it there.**
@@ -29,4 +29,5 @@ Right-click on waypoints and death points to edit or delete them
 
 ![2022-09-23_21 42 50](https://user-images.githubusercontent.com/7347489/192035973-3e8e6fb6-6094-432a-8959-e0665d1b753f.png)
 
-# 1.19.2 version
+# 1.19.2 version - Open Parties and Claims
+mod: [Open Parties and Claims](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims)

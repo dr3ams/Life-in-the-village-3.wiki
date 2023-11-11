@@ -1,6 +1,6 @@
 
 # [1.18.2]Tinker's Construct
-## Creating tools
+# Creating tools
 **Getting Started**
 
 [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is a mod about putting tools together in a wide variety of ways, then modifying them until they turn into something else. The tools never disappear and can be named and changed to your heart's desire. Once you make them, they're yours forever. Many different materials can be used to make your tools.
@@ -51,23 +51,3 @@ For **Basic Smeltery** you will need the following blocks:
 ![image](https://user-images.githubusercontent.com/7347489/200596095-d96a2c58-246e-4f6f-b9d3-1e273f556832.png)
 
 ![image](https://user-images.githubusercontent.com/7347489/200599042-e4d6cde8-9ae5-40ab-8475-a769606097e8.png)
-
-## Weapon Leveling
-mod: [Weapon leveling](https://www.curseforge.com/minecraft/mc-mods/weapon-leveling)
-
-Killing different mobs will give you weapon XP Points(Default: Animals=2; Monsters=10; Mini Bosses=50; Boss=100). Hitting Entities will also give you 1 XP point occasionally (Default: 20% Chance).
-The default max level is 100, every level will take more XP Points to level up than the one before it.
-
-* **Weapons:**
-
-    **Every level will increase the weapon's overall damage by 0.1 Attack Damage.**
-
-    ![image](https://user-images.githubusercontent.com/7347489/200603114-997d1d27-a94a-43a6-8f82-170565d010b3.png)
-
-Also support Tinker's Construct weapons!
-
-* **Armor:**
-
-    **Every level will increase the amount of damage reduction. This happens relative to the maximum reduction percentage (Default: 50%).**
-
-    ![image](https://user-images.githubusercontent.com/7347489/200603479-d0b2e386-357b-44cc-92d7-743191614125.png)

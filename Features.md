@@ -164,4 +164,11 @@ mod: [Human Companions](https://www.curseforge.com/minecraft/mc-mods/human-compa
 * Will fight for you and can carry items (don't recommend storing valuables in them as they die easily)
 * Make them follow you or patrol an area
 
+### Server Economy
+mod: [Money and Sign Shops](https://www.curseforge.com/minecraft/mc-mods/dicemc-money-mod)
+
+Is a a client-optional mod that adds non-item money and player/server sign shops.
+
+Server OPs need to configure it how they desire. _defaultconfigs/dicemcmm-server.toml_
+
 ### **+++ AND A LOT MORE!**

@@ -17,7 +17,22 @@ If playing on a server you can also forceload a chunk by clicking on already cla
 
 ![image](https://github.com/dr3ams/Life-in-the-village-3/assets/7347489/3387ea7c-28c9-4bcd-a3c9-0880bce8ac4e)
 
+## How to increase number of claimed chunks:
+If your didn't created your world configs are located at:
 
+_defaultconfigs/openpartiesandclaims-server.toml_
+
+In already created worlds:
+
+_saves/yourworld/serverconfig/openpartiesandclaims-server.toml_
+
+The line that you need to change:
+
+>**maxPlayerClaims = 50**
+
+The next line is responsible for maximum chunkloaded chunks(if you need that too)
+
+> maxPlayerClaimForceloads = 10
 # 1.18.2 version - FTB Chunks
 mod: [FTB Chunks](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge)
 

@@ -1,6 +1,16 @@
+# Tetra
+[Tetra](https://www.curseforge.com/minecraft/mc-mods/tetra)
+
+**Getting Started**
+1. Craft a mallet using two sticks and two planks
+2. Craft and place a vanilla crafting table
+3. Right click the table with the mallet to upgrade it into a workbench
+4. Craft a vanilla weapon, tool shield or a bow and place it in the workbench
+
+**Check the advancements window or/and quests to learn how to progress further**
+
 
 # [1.18.2]Tinker's Construct
-# Creating tools
 **Getting Started**
 
 [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is a mod about putting tools together in a wide variety of ways, then modifying them until they turn into something else. The tools never disappear and can be named and changed to your heart's desire. Once you make them, they're yours forever. Many different materials can be used to make your tools.
